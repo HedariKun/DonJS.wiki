@@ -1,6 +1,7 @@
 # Properties
 
 | Property | Type | Nullable 
+| -------- | ---- | --------
 | id | string | false
 | type | string([enum](#AttachmentTypes)) | false
 | url | string | false
