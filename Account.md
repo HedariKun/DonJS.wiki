@@ -17,8 +17,8 @@
 | avatarStatic | string | false
 | header | string | false
 | headerStatic | string | false
-| emojis | [[Emoji](../emoji)] | true
-| fields | [[Field](../field)] | true
+| emojis | [[Emoji](emoji)] | true
+| fields | [[Field](field)] | true
 | bot | boolean | true 
 
 # Methods
