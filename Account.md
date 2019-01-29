@@ -24,27 +24,27 @@
 # Methods
 * ## getFollowers
 
-| Parameters | Default | Description
-| ---------- | ------- | -----------
-| limit | 40 | the number of accounts you want to get.
+| Parameters | Default | type | Description
+| ---------- | ------- | ---- | -----------
+| limit | 40 | number | the number of accounts you want to get.
 
 * ## getFollowing
 
-| Parameters | Default | Description
-| ---------- | ------- | -----------
-| limit | 40 | the number of accounts you want to get.
+| Parameters | Default | type | Description
+| ---------- | ------- | ---- | -----------
+| limit | 40 | number | the number of accounts you want to get.
 
 * ## getStatuses
 
-| Parameters | Default | Description
-| ---------- | ------- | -----------
-| limit | 20 | the number of statuses you will get from that account.
+| Parameters | Default | type | Description
+| ---------- | ------- | ---- | -----------
+| limit | 20 | number |  the number of statuses you will get from that account.
 
 * ## followAccount
 
-| Parameters | Default | Description |
-| ---------- | ------- | -----------
-| showReblogs | false | if you want to follow the reblogs of that user.
+| Parameters | Default | type | Description |
+| ---------- | ------- | ---- | | -----------
+| showReblogs | false | boolean | if you want to follow the reblogs of that user.
 
 * ## unfollowAccount
 * ## blockAccount
