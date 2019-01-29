@@ -37,11 +37,11 @@
 # Methods
 * ## reply
 
-| Parameters | Default | Description
-| ---------- | ------- | -----------
-| status |  | a string that represent the status content
-| sensetive | false | to set the status to sensetive
-| spoiler | false | to set the status to spoiler
+| Parameters | Default | Type | Description
+| ---------- | ------- | ---- | -----------
+| status |  | string | a string that represent the status content
+| sensetive | string | false | to set the status to sensetive
+| spoiler | string | false | to set the status to spoiler
 
 * ## delete
 * ## reblogStatus
@@ -54,9 +54,9 @@
 * ## unmuteAccount
 * ## report
 
-| Parameters | Default | Description
-| ---------- | ------- | -----------
-| comment | | a string that represent the content of the report
+| Parameters | Default | Type | Description
+| ---------- | ------- | ---- | -----------
+| comment | | string | a string that represent the content of the report
 
 * ## getContext
 * ## getCard
