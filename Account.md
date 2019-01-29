@@ -42,8 +42,8 @@
 
 * ## followAccount
 
-| Parameters | Default | type | Description |
-| ---------- | ------- | ---- | | -----------
+| Parameters | Default | type | Description 
+| ---------- | ------- | ---- | -----------
 | showReblogs | false | boolean | if you want to follow the reblogs of that user.
 
 * ## unfollowAccount
