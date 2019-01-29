@@ -19,7 +19,7 @@
 | favourited | boolean | true
 | muted | boolean | true
 | sensetive | boolean | true
-| visibility | [VisibilityTypes](#visibilityTypes) | false
+| visibility | string(enum([VisibilityTypes](#visibilityTypes))) | false
 | mediaAttachments | [[Attachment](/attachment)] | false
 | mentions | [[Mention](/mention)] | false
 | tags | [[Tag](/tag)] | false
