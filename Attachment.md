@@ -11,9 +11,15 @@
 | meta | string | false
 | description | string | false
 
+# AttachmentTypes
+* unknown
+* image
+* gifv
+* video
+
 # Methods
 
 * ## update
-| Parameter | Default | type | Description
+| Parameter | Default | Type | Description
 | --------- | ------- | ---- | -----------
 | description | | string | a description for the attachemnt 
